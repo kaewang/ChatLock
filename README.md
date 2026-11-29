@@ -39,6 +39,14 @@ sends the line.
 - Messages that other plugins send through other game paths that skip `ExecuteCommandInner` are not
   covered.
 
+## Releasing
+
+1. Bump `<Version>` in `ChatLock/ChatLock.csproj` (e.g. `1.0.1.0`) and commit.
+2. Push a matching tag: `git tag v1.0.1.0 && git push origin v1.0.1.0`.
+
+The *Release* workflow builds the plugin and publishes a GitHub release with `latest.zip` and `ChatLock.json` attached.
+It fails if the tag does not match the project version.
+
 ## Building
 
 Requirements: the .NET 10 SDK and a Dalamud dev install (XIVLauncher installs one, or set `DALAMUD_HOME`).
