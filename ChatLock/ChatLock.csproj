@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <Author>kaewang</Author>
+    <Name>Chat Lock</Name>
+    <Punchline>Blocks all of your outgoing chat messages while enabled.</Punchline>
+    <Description>Use /chatlockon to stop any message you type (or send from a macro) from reaching say, shout, yell, party, alliance, free company, linkshells, cross-world linkshells, tells, novice network, PvP team or custom emotes. Blocked messages are dropped and an error is shown in your chat log. Use /chatlockoff to send messages normally again.</Description>
+    <Tags>chat;safety;utility</Tags>
+  </PropertyGroup>
+</Project>
