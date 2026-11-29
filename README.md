@@ -41,10 +41,11 @@ sends the line.
 
 ## Releasing
 
-1. Bump `<Version>` in `ChatLock/ChatLock.csproj` (e.g. `1.0.1.0`) and commit.
-2. Push a matching tag: `git tag v1.0.1.0 && git push origin v1.0.1.0`.
+1. Bump `<Version>` in `ChatLock/ChatLock.csproj` (e.g. `1.0.1.0`) and push to `main`.
+2. Publish a GitHub release with a matching tag (`v1.0.1.0`), either from the Releases page or with
+   `gh release create v1.0.1.0 --generate-notes`.
 
-The *Release* workflow builds the plugin and publishes a GitHub release with `latest.zip` and `ChatLock.json` attached.
+The *Release* workflow then builds the plugin and attaches `latest.zip` and `ChatLock.json` to the release.
 It fails if the tag does not match the project version.
 
 ## Building
